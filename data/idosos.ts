@@ -113,7 +113,7 @@ export const idosos: Idoso[] = [
     foto: "/idosos/helio.png",
     precisa: ["Hidratante e desodorante"],
     gostaria: ["Um relógio"],
-    adotado: true,
+    adotado: false,
   },
   {
     id: "genildo",
@@ -242,6 +242,15 @@ export const idosos: Idoso[] = [
     precisa: [],
     gostaria: ["Um turbante ou um vestido tamanho GG"],
     observacao: "Não gosta de cores escuras. Prefere vermelho.",
+    adotado: false,
+  },
+   {
+    id: "jose-wilson",
+    nome: "José Wilson",
+    foto: "/idosos/jose-wilson.jpeg",
+    precisa: ["Hidratante e desodorante"],
+    gostaria: ["Calça de moletom"],
+    observacao: "Número 44",
     adotado: false,
   },
 ];
