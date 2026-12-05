@@ -8,7 +8,6 @@ export type Idoso = {
   adotado: boolean;
 };
 
-// Para marcar uma adoção, altere adotado para true e publique a atualização.
 export const idosos: Idoso[] = [
   {
     id: "antonio",
@@ -56,7 +55,6 @@ export const idosos: Idoso[] = [
     observacao: "Ivete não gosta de cores escuras.",
     adotado: true,
   },
-
   {
     id: "maria-augusta",
     nome: "Maria Augusta",
@@ -73,7 +71,7 @@ export const idosos: Idoso[] = [
     precisa: ["Hidratante e desodorante"],
     gostaria: ["Uma calça de elástico branca, tamanho M"],
     observacao: "Desodorante não pode ser roll-on.",
-    adotado: false,
+    adotado: true,
   },
   {
     id: "adhemar",
@@ -89,7 +87,7 @@ export const idosos: Idoso[] = [
     foto: "/idosos/tereza.png",
     precisa: ["Uma Crocs tamanho 38, cor escura"],
     gostaria: ["Uma blusa de malha com botão, tamanho M"],
-    adotado: false,
+    adotado: true,
   },
   {
     id: "francisca",
@@ -113,7 +111,7 @@ export const idosos: Idoso[] = [
     foto: "/idosos/helio.png",
     precisa: ["Hidratante e desodorante"],
     gostaria: ["Um relógio"],
-    adotado: false,
+    adotado: true,
   },
   {
     id: "genildo",
@@ -185,7 +183,7 @@ export const idosos: Idoso[] = [
     foto: "/idosos/nailza.png",
     precisa: ["Hidratante e desodorante"],
     gostaria: ["Uma boneca com cabelo"],
-    adotado: false,
+    adotado: true,
   },
   {
     id: "deusdete",
@@ -193,7 +191,7 @@ export const idosos: Idoso[] = [
     foto: "/idosos/deusdete.png",
     precisa: ["Hidratante e desodorante"],
     gostaria: ["Um vestido azul claro"],
-    adotado: false,
+    adotado: true,
   },
   {
     id: "leila",
@@ -242,9 +240,9 @@ export const idosos: Idoso[] = [
     precisa: [],
     gostaria: ["Um turbante ou um vestido tamanho GG"],
     observacao: "Não gosta de cores escuras. Prefere vermelho.",
-    adotado: false,
+    adotado: true,
   },
-   {
+  {
     id: "jose-wilson",
     nome: "José Wilson",
     foto: "/idosos/jose-wilson.jpeg",
