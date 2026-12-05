@@ -250,7 +250,7 @@ export const idosos: Idoso[] = [
     foto: "/idosos/jose-wilson.jpeg",
     precisa: ["Hidratante e desodorante"],
     gostaria: ["Calça de moletom"],
-    observacao: "Número 44",
+    observacao: "Número 44 ",
     adotado: false,
   },
 ];
